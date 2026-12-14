@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard - Ghar Seva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏠 Ghar Seva</h1>
+  <p>Customer Dashboard</p>
+</header>
+
+<div class="container">
+
+  <h2>Welcome Customer 👋</h2>
+  <p>Apne ghar ke kaam ke liye service select karein.</p>
+
+  <h2 style="margin-top:25px;">Select Your Location</h2>
+
+  <input type="text" id="city" placeholder="Enter City">
+  <input type="text" id="area" placeholder="Enter Area">
+  <input type="text" id="pincode" placeholder="Enter PIN Code">
+
+  <h2 style="margin-top:25px;">Our Services</h2>
+
+  <div class="services">
+
+    <div class="service" onclick="selectService('Plumber')">
+      <span>🔧</span>Plumber
+    </div>
+
+    <div class="service" onclick="selectService('Electrician')">
+      <span>⚡</span>Electrician
+    </div>
+
+    <div class="service" onclick="selectService('Carpenter')">
+      <span>🪚</span>Carpenter
+    </div>
+
+    <div class="service" onclick="selectService('AC Repair')">
+      <span>❄️</span>AC Repair
+    </div>
+
+    <div class="service" onclick="selectService('Painter')">
+      <span>🎨</span>Painter
+    </div>
+
+    <div class="service" onclick="selectService('Cleaning')">
+      <span>🧹</span>Cleaning
+    </div>
+
+  </div>
+
+  <h2 style="margin-top:30px;">My Bookings</h2>
+  <p>Abhi aapki koi booking nahi hai.</p>
+
+  <button onclick="history.back()">Back</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
