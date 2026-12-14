@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worker Registration - Ghar Seva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏠 Ghar Seva</h1>
+  <p>Worker Registration</p>
+</header>
+
+<div class="container">
+
+  <h2>Join As A Professional 👷</h2>
+  <p>Apni details bharkar Ghar Seva se judein.</p>
+
+  <form id="workerForm">
+
+    <h3>Personal Details</h3>
+
+    <input type="text" id="workerName"
+      placeholder="Full Name" required>
+
+    <input type="tel" id="workerMobile"
+      placeholder="Mobile Number" maxlength="10" required>
+
+    <input type="number" id="workerAge"
+      placeholder="Age" min="18" required>
+
+    <h3>Work Details</h3>
+
+    <select id="workerService" required>
+      <option value="">Select Your Work</option>
+      <option>Plumber</option>
+      <option>Electrician</option>
+      <option>Carpenter</option>
+      <option>AC Repair</option>
+      <option>Painter</option>
+      <option>Cleaning</option>
+      <option>Appliance Repair</option>
+    </select>
+
+    <input type="number" id="experience"
+      placeholder="Experience in Years" min="0" required>
+
+    <input type="text" id="charges"
+      placeholder="Starting Charges (₹)" required>
+
+    <h3>Location Details</h3>
+
+    <input type="text" id="workerCity"
+      placeholder="City" required>
+
+    <input type="text" id="workerArea"
+      placeholder="Area / Locality" required>
+
+    <input type="text" id="workerPincode"
+      placeholder="PIN Code" maxlength="6" required>
+
+    <h3>Profile Details</h3>
+
+    <label>Profile Photo</label>
+    <input type="file" id="workerPhoto" accept="image/*">
+
+    <label>Work Photos</label>
+    <input type="file" id="workPhotos"
+      accept="image/*" multiple>
+
+    <button type="submit">Register as Worker</button>
+
+  </form>
+
+</div>
+
+<script>
+document.getElementById("workerForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const mobile =
+    document.getElementById("workerMobile").value;
+
+  const pin =
+    document.getElementById("workerPincode").value;
+
+  if (!/^[6-9][0-9]{9}$/.test(mobile)) {
+    alert("Valid 10 digit mobile number dalein.");
+    return;
+  }
+
+  if (!/^[0-9]{6}$/.test(pin)) {
+    alert("Valid 6 digit PIN code dalein.");
+    return;
+  }
+
+  alert("Registration form ready! Firebase connection abhi baki hai.");
+
+});
+</script>
+
+</body>
+</html>
